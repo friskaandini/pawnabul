@@ -1,7 +1,5 @@
 # PAWNABUL — Pet Salon & Hotel (PHP)
 
-Fork dari `hewanpbo` (Tkinter) menjadi aplikasi web PHP bergaya SaaS. Tanpa framework, tanpa Composer, database SQLite otomatis.
-
 ## Kebutuhan
 PHP 7.4 atau lebih baru dengan ekstensi `pdo_sqlite` (di XAMPP aktif secara bawaan; kalau error "could not find driver", hapus tanda `;` di `extension=pdo_sqlite` pada `php.ini`).
 
@@ -27,7 +25,7 @@ Di **Check-In** beberapa hewan milik satu pemilik dicentang sekaligus (masing-ma
 - Polymorphism: `hitungBiaya($hargaDasar, $lamaHari)` — dasar Rp 30.000/hari; anjing > 10 kg +Rp 25.000/hari; kelinci −Rp 5.000/hari
 - `StrukPembayaran` + `ItemStruk` menggabungkan banyak hewan ke satu struk
 
-## Pembagian modul (sama seperti proyek asli dosen)
+## Pembagian modul 
 | File | Isi |
 |---|---|
 | `index.php` | dashboard (ringkasan, grafik, kalender) + titik masuk |
