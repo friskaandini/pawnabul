@@ -1,0 +1,8 @@
+# Apache (XAMPP/Laragon): arahkan semua ke index.php, kecuali folder assets
+RewriteEngine On
+RewriteRule ^(models|views|templates)/ - [F,L]
+RewriteCond %{REQUEST_URI} !^.*/assets/
+RewriteRule ^ index.php [L]
+<FilesMatch "\.(db|sqlite)$">
+    Require all denied
+</FilesMatch>
